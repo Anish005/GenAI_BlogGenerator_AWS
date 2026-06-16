@@ -3,7 +3,7 @@
 ## 📖 Project Overview
 This project is an end-to-end Generative AI application built entirely on the AWS Cloud. It provides a serverless RESTful API that accepts a user-defined topic and automatically generates a 200-word blog post.
 
-The generated content is dynamically created using Meta's Llama 2 Foundation Model and is automatically archived as a text file in cloud storage.
+The generated content is dynamically created using Google's Gemma 3  Model and is automatically archived as a text file in cloud storage.
 
 ## 🧠 Technical Concepts & Architecture
 The architecture is fully serverless, meaning there are no servers or clusters to provision or manage, and it automatically scales based on demand.
